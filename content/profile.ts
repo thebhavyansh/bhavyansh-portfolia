@@ -13,4 +13,4 @@ export const metrics = [
   {value:"~1.5 yrs", label:"Professional experience"},
 ];
 export const links: {email:string; linkedin:string; resume:string; other:{label:string; url:string}[]} =
-  {email:"", linkedin:"", resume:"", other:[]};
+  {email:"bhavyanshtomar22@gmail.com", linkedin:"https://www.linkedin.com/in/bhavyanshtomar", resume:"", other:[]};

@@ -19,11 +19,11 @@ Reviewed 7 December 2026. Portfolio source, artwork, public inventory and case-s
 - npm run start served the optimized application locally. Chrome visited all nine content routes at 375, 768 and 1440 pixels. Each route returned 200, had one main heading, exposed its canonical path and fit the viewport.
 - The browser audit checked same-site links and fragment destinations, the missing-route 404, favicon, share image and robots file. The project filter, mobile navigation and theme persistence worked. The issue collector recorded zero browser exceptions or console errors.
 - Axe reported zero violations in the tested WCAG 2 A/AA and 2.1 AA rulesets across the nine routes in dark desktop and light mobile views. Visual inspection also covered the desktop homepage. Automated checks do not establish full accessibility conformance.
-- Contact destinations and résumé downloads are conditional. Their absence matches the empty configuration. A live email address, external profile and PDF download still need validation when approved assets are supplied.
+- The owner supplied an email address and LinkedIn profile for the public Contact section. The résumé download remains optional.
 - Lighthouse scores and a hosted Vercel deployment were not measured.
 
 ## Privacy and remaining inputs
 
 The public site contains conceptual diagrams, locally bundled fonts, custom illustrations, public technology names and the sanitized professional account. A source scan for common private-key, API-key, credential-bearing connection URI, internal domain and local path patterns produced no matches. No company source, operational exports, customer data, private repository links, screenshots or environment files were copied into the site. Local inspection excluded credentials and environment values. No existing project scripts were executed during discovery.
 
-Optional inputs are an approved email address, LinkedIn URL, résumé PDF, additional professional links, custom domain and any separately owned personal repositories the author wants verified. Before publication, review the final wording and confirm the approximate experience metric is still current.
+Optional inputs are a résumé PDF, additional professional links, custom domain and any separately owned personal repositories the author wants verified. Before publication, review the final wording and confirm the approximate experience metric is still current.
